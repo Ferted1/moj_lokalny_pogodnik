@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Moj Lokalny Pogodnik",
+    "slug": "moj-lokalny-pogodnik",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ]
+  }
+}
